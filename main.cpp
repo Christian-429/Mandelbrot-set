@@ -1,7 +1,6 @@
 #include <iostream>
 #include <SFML/Graphics.hpp>
 #include <SFML/Audio.hpp>
-#include <complex>
 #include "ComplexPlane.h"
 
 using namespace std;
@@ -26,7 +25,7 @@ int main()
 
 	//sound
 	SoundBuffer zoomInBuffer;
-	zoomInBuffer.loadFromFile("sound/zoomIn.wav");
+	zoomInBuffer.loadFromFile("sound/zoomin.wav");
 	Sound zoomInSound;
 	zoomInSound.setBuffer(zoomInBuffer);
 
